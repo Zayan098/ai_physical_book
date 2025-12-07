@@ -1,0 +1,31 @@
+{
+  "createdAt": "2025-12-07T18:38:09.970Z",
+  "documentCount": 25,
+  "paths": [
+    "index.md",
+    "module1/intro.md",
+    "module1/lesson1.md",
+    "module1/lesson2.md",
+    "module1/lesson3.md",
+    "module1/lesson4.md",
+    "module1/lesson5.md",
+    "module2/intro.md",
+    "module2/lesson1.md",
+    "module2/lesson2.md",
+    "module2/lesson3.md",
+    "module2/lesson4.md",
+    "module2/lesson5.md",
+    "module3/intro.md",
+    "module3/lesson1.md",
+    "module3/lesson2.md",
+    "module3/lesson3.md",
+    "module3/lesson4.md",
+    "module3/lesson5.md",
+    "module4/intro.md",
+    "module4/lesson1.md",
+    "module4/lesson2.md",
+    "module4/lesson3.md",
+    "module4/lesson4.md",
+    "module4/lesson5.md"
+  ]
+}

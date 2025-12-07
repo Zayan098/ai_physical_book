@@ -1,0 +1,83 @@
+# Docusaurus build output
+build/
+dist/
+public/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.npm/
+
+# Dependencies
+.dependency-cruiser.json
+.dependency-cruiser-archi.json
+
+# Production
+env.production
+
+# Environment variables
+.env*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+ehthumbs.db
+Icon?
+.apdisk
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build
+.next/
+out/
+.nuxt/
+dist/
+
+# Python (in case we have Python examples)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Docusaurus specific
+.docusaurus/
+.cache/
+.sass-cache/
+.vercel/
+.now/
+
+# Documentation
+docs/build/
+docs/_build/
